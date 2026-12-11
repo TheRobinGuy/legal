@@ -7,7 +7,7 @@ this one public repo is served by GitHub Pages, with a folder per app:
 
 | App | Folder | Policy URL | Status |
 | --- | --- | --- | --- |
-| Camino Diary | [`camino-diary/`](camino-diary/) | `/camino-diary/privacy/` | Draft; has the crash report, usage count and map download sections and the contact address; still needs the legal name and date. Merge with the release that sends them |
+| Camino Diary | [`camino-diary/`](camino-diary/) | `/camino-diary/privacy/` (terms of service: `/camino-diary/terms/`; deletion requests: `/camino-diary/delete-data/`) | Published 11 Dec 2026: crash reports and usage counts (Sentry, opt-out), the one-off unlock (RevenueCat), map downloads through Google Play. Cloud backup is built but not live; its section is a `WHEN` comment in the policy |
 | Wild Swim Log | [`wild-swim-log/`](wild-swim-log/) | `/wild-swim-log/privacy/` (terms of service: `/wild-swim-log/terms/`; deletion requests: `/wild-swim-log/delete-account/`) | Ready; the privacy policy describes the free live-warning check, so merge this branch with the release that ships it |
 | Line of Fire | [`line-of-fire/`](line-of-fire/) | `/line-of-fire/privacy/` (terms of service: `/line-of-fire/terms/`) | Updated 15 Nov 2026 for Sentry (opt-in), RevenueCat purchases, the access code and local co-op (Nearby permissions); merge before the production release |
 

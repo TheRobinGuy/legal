@@ -5,13 +5,11 @@ permalink: /camino-diary/privacy/
 
 # Camino Diary privacy policy
 
-> **Draft, not yet in effect.** TODO before publishing: fill the developer's legal name and the contact address, set
-> the date below, and remove this notice.
+Last updated: 11 December 2026
 
-Last updated: TODO
-
-Camino Diary is a trip planner and diary for the Camino de Santiago, made by Seanchas (TODO: legal name as registered
-in the Play Console). This policy says what the app does with your information.
+Camino Diary is a trip planner and diary for the Camino de Santiago, made by Seanchas, in Ireland. This policy says
+what the app does with your information. The [terms of service](../terms/) cover using the app, and
+[Delete your Camino Diary data](../delete-data/) says how to have anything we hold deleted.
 
 **In short: your plans, diary pages, photos and stamps stay on your phone. We don't collect them, and we can't see
 them.** There is no account and no sign-in.
@@ -26,6 +24,12 @@ Everything you put into Camino Diary is stored on your phone, inside the app's o
 - your settings.
 
 None of it is sent to us. The app has no servers of its own.
+
+<!-- WHEN cloud backup ships (backup.url set in the release build; docs/BACKUP-REVIEW.md in the app repo), add a
+     section: what is uploaded (each trip, photos included, encrypted on the phone with a key from the recovery code,
+     which never leaves it), what the server can see (sizes, times, a hash of the auth key, the purchase account sent
+     once to check the unlock), where it is stored (Cloudflare, EU), the two-year expiry, and how to delete it in the
+     app. Add Cloudflare to "Who handles your data for us", the deletion page, and the Data safety form. -->
 
 **Maps.** The routes, their stages and places come with the app. The offline map of a route is a download that the app
 asks for when you tap Download, or leave the box ticked when you start a trip. It comes through Google Play, the way
@@ -102,13 +106,12 @@ all. To have the reports from your phone deleted, email us the ID shown there.
 
 ## Purchases
 
-<!-- WHEN paid features ship through RevenueCat, replace this paragraph: payments are handled by Google Play; the app
-     uses RevenueCat (RevenueCat, Inc.) to check what you've bought, which receives a random app user ID, your
-     purchase records and basic device details; we see purchase records, never your payment details. Update the
-     Data safety form. -->
-
-Camino Diary doesn't sell anything inside the app yet. When it does, payment will be handled by Google Play, and we
-will never see your card or payment details.
+The app is free to use, with a one-off purchase that unlocks the full app. Payment is handled by Google Play; we never
+see your card or payment details. The app uses RevenueCat (RevenueCat, Inc., United States) to check what you have
+bought, so the unlock works and can be restored on a new phone. RevenueCat receives a random app user ID the app makes
+for itself, your purchase records from Google Play, and basic device details (such as the phone's model, Android
+version, the app's version and your country). We see purchase records, never your payment details. The ID is shown as
+"Account ID" on the unlock screen.
 
 ## Contact
 
@@ -121,26 +124,46 @@ use them only to reply, and we don't add you to any list.
 - No selling or sharing of your information.
 - No tracking across other apps or websites.
 
+## Who handles your data for us
+
+| Service | What it handles | Its policy |
+| --- | --- | --- |
+| Sentry (Functional Software, Inc.) | Crash reports and usage counts, if Diagnostics is on | [sentry.io/privacy](https://sentry.io/privacy/) |
+| RevenueCat, Inc. | Purchase records and a random app user ID | [revenuecat.com/privacy](https://www.revenuecat.com/privacy/) |
+| Google Play | Payments, app delivery and map downloads | [policies.google.com/privacy](https://policies.google.com/privacy) |
+
+Sentry and RevenueCat act on our instructions as processors, under their own data processing terms. Both are based in
+the United States, so your data may be processed outside the EU and the UK, under the safeguards in those terms.
+
 ## Deleting your data
 
 Deleting a trip in the app deletes its pages, photos and stamps. Uninstalling the app deletes everything it stored on
 your phone. Copies you made yourself (exports, the automatic copy's folder) and your Android backup are yours to
 delete; your Google account settings show and delete the backup.
 
+The little we hold (crash reports and usage counts, purchase records, and emails you sent us) can be deleted on
+request: [Delete your Camino Diary data](../delete-data/) says how. Google Play and RevenueCat keep purchase records
+as the law requires.
+
 ## Children
 
-Camino Diary is not directed at children. It collects no information from anyone, children included.
+Camino Diary is not directed at children, and we do not knowingly collect information from anyone under 16.
 
 ## Your rights
 
-Because we don't hold any of your information, there is normally nothing for us to give you, correct or delete. If
-you've emailed us and want that email deleted, ask and we will delete it. If you're in the EU or the UK, you also have
-the right to complain to your data protection authority.
+We hold none of your trips, pages or photos, so for those there is nothing for us to give you, correct or delete.
+For what we do hold (crash reports and usage counts, purchase records, and emails you sent us), if you are in the EU,
+the EEA or the UK you can ask us for a copy, to correct or delete it, or to restrict or object to how we use it. Write
+to us at the address below. You can also complain to your data protection authority; in Ireland that is the Data
+Protection Commission (dataprotection.ie).
 
 ## Changes
 
 If this policy changes, the new version will be posted here with a new date. Every past version is kept in
 [this page's history](https://github.com/TheRobinGuy/legal/commits/main/camino-diary/privacy.md).
+
+<!-- WHEN a new network service, SDK or permission is added, add a row or section here in the same release, and
+     update the Data safety form. -->
 
 ## Contact us
 
